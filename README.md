@@ -41,11 +41,11 @@
 |---|---|
 | [![Подключение в Claude Code](https://share.gistrec.cloud/askads-mcp/terminal-metrica-claude.gif)](https://share.gistrec.cloud/askads-mcp/terminal-metrica-claude.mp4) | [![Подключение в Codex](https://share.gistrec.cloud/askads-mcp/terminal-metrica-codex.gif)](https://share.gistrec.cloud/askads-mcp/terminal-metrica-codex.mp4) |
 
-По URL в браузере — коннектор AskAds (Директ, Метрика и Вебмастер вместе, только чтение):
+По URL в браузере — коннектор AskAds (Директ, Метрика и Вебмастер вместе, только чтение, видео без звука):
 
 | ChatGPT | Claude |
 |---|---|
-| [![Подключение в ChatGPT](https://share.gistrec.cloud/askads-mcp/chatgpt.gif)](https://share.gistrec.cloud/askads-mcp/chatgpt.mp4) | [![Подключение в Claude](https://share.gistrec.cloud/askads-mcp/claude.gif)](https://share.gistrec.cloud/askads-mcp/claude.mp4) |
+| [![Подключение в ChatGPT](https://share.gistrec.cloud/askads-mcp/web-chatgpt-direct.gif)](https://share.gistrec.cloud/askads-mcp/web-chatgpt-direct.mp4) | [![Подключение в Claude](https://share.gistrec.cloud/askads-mcp/web-claude-direct.gif)](https://share.gistrec.cloud/askads-mcp/web-claude-direct.mp4) |
 
 Все видео на одной странице: [share.gistrec.cloud/askads-mcp](https://share.gistrec.cloud/askads-mcp/index.html).
 
